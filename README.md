@@ -6,13 +6,13 @@ An AI browser companion. Describe what you want to do, and Nimbus helps you navi
 
 ## Download
 
-Nimbus 0.0.23-alpha is available for:
+Nimbus 0.0.24-alpha is available for:
 
 - [macOS 13+ — Apple Silicon](https://github.com/syllogismos/nimbus/releases/latest/download/Nimbus-mac-arm64.dmg)
-- [Windows — x64](https://github.com/syllogismos/nimbus/releases/download/v0.0.23-alpha/Nimbus-0.0.23-alpha-win-x64.exe)
-- [Debian/Ubuntu Linux — amd64](https://github.com/syllogismos/nimbus/releases/download/v0.0.23-alpha/Nimbus-0.0.23-alpha-linux-amd64.deb)
+- [Windows — x64](https://github.com/syllogismos/nimbus/releases/download/v0.0.24-alpha/Nimbus-0.0.24-alpha-win-x64.exe)
+- [Debian/Ubuntu Linux — amd64](https://github.com/syllogismos/nimbus/releases/download/v0.0.24-alpha/Nimbus-0.0.24-alpha-linux-amd64.deb)
 
-[Release notes and checksums](https://github.com/syllogismos/nimbus/releases/tag/v0.0.23-alpha)
+[Release notes and checksums](https://github.com/syllogismos/nimbus/releases/tag/v0.0.24-alpha)
 
 ## Homebrew (macOS)
 
